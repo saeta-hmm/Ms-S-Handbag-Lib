@@ -20,6 +20,9 @@ Some common code for me other mods to utilize.
 #[[mixins]]
 #config="${mod_id}.mixins.json"
 
+[[accessTransformers]]
+    file="META-INF/accesstransformer.cfg"
+
 [[dependencies."${mod_id}"]]
     modId="neoforge"
     type="required"
